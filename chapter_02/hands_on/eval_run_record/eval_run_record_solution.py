@@ -63,8 +63,8 @@ def hash_dataset(examples: List[Dict]) -> str:
     # produce different JSON strings and therefore different hashes.
     # separators=(',', ':') removes whitespace to produce a compact,
     # deterministic representation.
-    serialised = json.dumps(examples, sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(serialised.encode("utf-8")).hexdigest()
+    serialized = json.dumps(examples, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(serialized.encode("utf-8")).hexdigest()
 
 
 # ── Exercise 2: Building a run record ────────────────────────────────────────

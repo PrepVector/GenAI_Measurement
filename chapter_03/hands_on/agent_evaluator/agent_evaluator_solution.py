@@ -128,7 +128,7 @@ def evaluate_tool_call(
             ),
         )
 
-    # Serialise tool calls to JSON for the prompt. Using json.dumps
+    # Serialize tool calls to JSON for the prompt. Using json.dumps
     # ensures consistent formatting and handles nested dicts cleanly.
     actual = (
         json.dumps({
@@ -291,7 +291,7 @@ def evaluate_agent_trajectory(
     )
 
 
-# ── Exercise 5: Serialisation ─────────────────────────────────────────────────
+# ── Exercise 5: Serialization ─────────────────────────────────────────────────
 
 def to_run_record(evaluation: TaskEvaluation) -> dict:
     return {

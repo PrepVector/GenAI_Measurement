@@ -9,7 +9,7 @@ A fully instrumented two-model agent pipeline that:
 - Routes queries through a classification model to a generation model
 - Attributes pipeline failures to the specific layer that caused them
 - Aggregates failure attributions into a diagnostic report
-- Serialises trace data into the Chapter 2 eval run record format
+- Serializes trace data into the Chapter 2 eval run record format
 
 ## Why this matters
 
@@ -34,12 +34,12 @@ make the failure location visible; the attribution judge makes it named.
 | 2 | `route_query()`, `generate_response()`, `run_traced_agent()` | Two-model pipeline, layer tagging |
 | 3 | `attribute_trace_failure()` | LLM attribution judge |
 | 4 | `build_diagnostic_report()` | Failure rate aggregation |
-| 5 | `trace_to_run_record()`, `summarise_traces()` | Serialisation, P95 latency |
+| 5 | `trace_to_run_record()`, `summarise_traces()` | Serialization, P95 latency |
 
 ## Running the tests
 
 ```bash
-cd chapter_03/hands_on/section_4_trace_pipeline
+cd chapter_03/hands_on/trace_pipeline
 pytest tests/ -v
 
 # One exercise at a time

@@ -285,11 +285,11 @@ def build_diagnostic_report(
     raise NotImplementedError("Implement build_diagnostic_report() — Exercise 4")
 
 
-# ── Exercise 5: Serialisation ─────────────────────────────────────────────────
+# ── Exercise 5: Serialization ─────────────────────────────────────────────────
 
 def trace_to_run_record(trace: AgentTrace) -> dict:
     """
-    Serialise a trace for inclusion in the Chapter 2 eval run record.
+    Serialize a trace for inclusion in the Chapter 2 eval run record.
 
     TODO (Exercise 5):
       Return a dict with these keys:

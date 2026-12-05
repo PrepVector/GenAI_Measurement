@@ -234,7 +234,7 @@ class TestExercise4:
         assert result.correctness_category == "not_needed"
 
 
-# ── Exercise 5: Serialisation ─────────────────────────────────────────────────
+# ── Exercise 5: Serialization ─────────────────────────────────────────────────
 
 class TestExercise5:
 

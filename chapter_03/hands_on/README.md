@@ -18,14 +18,9 @@ Each exercise folder contains three things:
 
 ## Running the tests
 
-From the repo root:
+Run the tests from inside a specific exercise folder:
 ```bash
-pytest chapter_03/ -v
-```
-
-From inside a specific exercise folder:
-```bash
-cd chapter_03/hands_on/section_3_agent_evaluator
+cd chapter_03/hands_on/agent_evaluator
 pytest tests/ -v
 ```
 
@@ -33,5 +28,5 @@ pytest tests/ -v
 
 Work through the exercises in the order they appear in the book:
 
-1. `section_2_freshness_pipeline/` — no Anthropic API calls required
-2. `section_3_agent_evaluator/` — requires an Anthropic API key
+1. `freshness_pipeline/` — no Anthropic API calls required
+2. `agent_evaluator/` — requires an Anthropic API key

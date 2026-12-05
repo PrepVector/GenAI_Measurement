@@ -6,8 +6,8 @@ Two exercises in this chapter, each in its own subfolder:
 
 | Folder | Exercise | Depends on |
 |--------|----------|------------|
-| `section_4_freshness_monitor/` | Freshness monitoring pipeline | Nothing |
-| `section_5_eval_run_record/` | Versioned eval run record | Section 4 output format |
+| `freshness_monitor/` | Freshness monitoring pipeline | Nothing |
+| `eval_run_record/` | Versioned eval run record | Section 4 output format |
 
 Work through them in order. The run record in Section 5 incorporates
 the freshness output from Section 4 as a nested field — understanding
@@ -33,13 +33,10 @@ tests at once (`pytest tests/ -v`) or run one exercise at a time
 
 ## Running the tests
 
-From the repo root:
+Run the tests from inside an exercise folder:
 ```bash
-# All Chapter 2 tests
-pytest chapter_02/ -v
-
 # One exercise
-cd chapter_02/hands_on/section_4_freshness_monitor
+cd chapter_02/hands_on/freshness_monitor
 pytest tests/ -v
 
 # One exercise class only
@@ -80,8 +77,8 @@ passes all tests, it is correct for the purposes of this chapter.
   the timestamp should record when the artifacts were locked, not when
   results were computed.
 - Hardcoding `float("inf")` in the JSON output — `float("inf")` is not
-  JSON-serialisable. Convert infinite ingestion lag values to `null` or
-  a large sentinel integer before serialising.
+  JSON-serializable. Convert infinite ingestion lag values to `null` or
+  a large sentinel integer before serializing.
 - Returning the first artifact that changed rather than all changed
   artifacts in `diff_run_records()` — the diff must report every
   changed artifact, not just the first.

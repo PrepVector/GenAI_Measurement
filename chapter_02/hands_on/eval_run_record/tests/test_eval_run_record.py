@@ -134,7 +134,7 @@ class TestExercise2BuildRecord:
     def test_notes_set(self, record):
         assert record.notes == "Test run"
 
-    def test_serialisation_top_level_keys(self, record):
+    def test_serialization_top_level_keys(self, record):
         d = run_record_to_dict(record)
         for key in [
             "run_id", "timestamp", "artifact_versions",
@@ -143,7 +143,7 @@ class TestExercise2BuildRecord:
         ]:
             assert key in d
 
-    def test_serialisation_artifact_keys(self, record):
+    def test_serialization_artifact_keys(self, record):
         d = run_record_to_dict(record)
         for key in [
             "model_version", "prompt_hash", "index_id",
@@ -151,7 +151,7 @@ class TestExercise2BuildRecord:
         ]:
             assert key in d["artifact_versions"]
 
-    def test_serialisation_metric_keys(self, record):
+    def test_serialization_metric_keys(self, record):
         d = run_record_to_dict(record)
         for key in [
             "goal_metric_score", "guardrail_passed", "hallucination_rate",
@@ -164,7 +164,7 @@ class TestExercise2BuildRecord:
         score = d["aggregate_metrics"]["goal_metric_score"]
         assert score == round(score, 4)
 
-    def test_json_serialisable(self, record):
+    def test_json_serializable(self, record):
         d = run_record_to_dict(record)
         json.dumps(d)
 

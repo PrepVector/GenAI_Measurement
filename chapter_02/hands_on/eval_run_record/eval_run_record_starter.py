@@ -84,7 +84,7 @@ def hash_dataset(examples: List[Dict]) -> str:
     Compute a deterministic content hash for a list of evaluation examples.
 
     TODO (Exercise 1):
-      1. Serialise examples to a JSON string with sort_keys=True and
+      1. Serialize examples to a JSON string with sort_keys=True and
          separators=(',', ':') to ensure deterministic output regardless
          of key insertion order.
       2. Return the SHA-256 hex digest of the UTF-8 encoded string.
@@ -118,7 +118,7 @@ def build_run_record(
 
 def run_record_to_dict(record: EvalRunRecord) -> dict:
     """
-    Serialise an EvalRunRecord to a JSON-serialisable dict.
+    Serialize an EvalRunRecord to a JSON-serializable dict.
 
     TODO (Exercise 2):
       Return a dict with these top-level keys:
@@ -146,7 +146,7 @@ def run_record_to_dict(record: EvalRunRecord) -> dict:
 
 def diff_run_records(record_a: dict, record_b: dict) -> dict:
     """
-    Compare two serialised run records and identify what changed.
+    Compare two serialized run records and identify what changed.
 
     TODO (Exercise 3):
       Compare the artifact_versions and aggregate_metrics sections of

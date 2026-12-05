@@ -11,7 +11,7 @@ your retrieval index are, per domain. The pipeline:
 - Compares per-domain staleness rates against configurable thresholds
 - Raises alerts for domains that have breached their threshold
 - Suppresses domains whose staleness is too severe to serve safely
-- Serialises results into a JSON structure that integrates with the
+- Serializes results into a JSON structure that integrates with the
   eval run record built in Section 5
 - Provides a diff function for comparing the freshness profiles of two
   consecutive runs
@@ -38,13 +38,13 @@ this. Freshness monitoring is the measurement layer that catches it.
 | 1 | `staleness_hours()`, `ingestion_lag_hours()` | Time delta arithmetic, sentinel values |
 | 2 | `compute_domain_report()` | Aggregation, threshold comparison |
 | 3 | `run_freshness_monitor()` | Grouping, weighted averaging, alert generation |
-| 4 | `freshness_to_run_record()` | Serialisation, rounding |
+| 4 | `freshness_to_run_record()` | Serialization, rounding |
 | 5 | `diff_freshness()` | Set operations, delta thresholds |
 
 ## Running the tests
 
 ```bash
-cd chapter_02/hands_on/section_4_freshness_monitor
+cd chapter_02/hands_on/freshness_monitor
 pytest tests/ -v
 
 # Run one exercise at a time

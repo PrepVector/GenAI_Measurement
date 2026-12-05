@@ -137,7 +137,7 @@ class TestExercise5OfflineGate:
             assert cond["threshold"] == round(cond["threshold"], 4)
             assert cond["gap"]       == round(cond["gap"],       4)
 
-    def test_json_serialisable(self):
+    def test_json_serializable(self):
         r = gate_and_record(GATE_SAMPLE_RECORD, **GATE_SAMPLE_THRESHOLDS)
         json.dumps(r)
 

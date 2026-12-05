@@ -377,9 +377,9 @@ class TestExercise4DiagnosticReport:
         assert isinstance(report, DiagnosticReport)
 
 
-# ── Exercise 5: Serialisation ─────────────────────────────────────────────────
+# ── Exercise 5: Serialization ─────────────────────────────────────────────────
 
-class TestExercise5Serialisation:
+class TestExercise5Serialization:
 
     def test_run_record_required_keys(self):
         trace = make_trace()
@@ -413,7 +413,7 @@ class TestExercise5Serialisation:
         record = trace_to_run_record(trace)
         assert record["total_cost_usd"] == round(0.000123456789, 6)
 
-    def test_run_record_json_serialisable(self):
+    def test_run_record_json_serializable(self):
         trace = make_trace()
         record = trace_to_run_record(trace)
         json.dumps(record)

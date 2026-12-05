@@ -85,8 +85,8 @@ def hash_dataset(examples: List[Dict]) -> str:
     # sort_keys=True is the critical argument — without it two dicts with
     # the same content but different insertion orders produce different
     # JSON strings and therefore different hashes.
-    serialised = json.dumps(examples, sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(serialised.encode("utf-8")).hexdigest()
+    serialized = json.dumps(examples, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(serialized.encode("utf-8")).hexdigest()
 
 
 # ── Exercise 2 ────────────────────────────────────────────────────────────────

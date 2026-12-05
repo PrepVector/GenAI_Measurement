@@ -140,11 +140,11 @@ def run_monitor(
     raise NotImplementedError("Implement run_monitor() — Exercise 3")
 
 
-# ── Exercise 4: Serialisation ─────────────────────────────────────────────────
+# ── Exercise 4: Serialization ─────────────────────────────────────────────────
 
 def to_run_record(result: FreshnessMonitorResult) -> dict:
     """
-    Serialise the freshness result for the Chapter 2 eval run record.
+    Serialize the freshness result for the Chapter 2 eval run record.
 
     TODO (Exercise 4):
       Return a dict with:

@@ -103,9 +103,9 @@ def evaluate_tool_call(
       2. Build a user prompt that provides:
            - The overall task description
            - The agent's reasoning at this step
-           - The agent's actual tool call (serialised as JSON),
+           - The agent's actual tool call (serialized as JSON),
              or "No tool called" if tool_call is None
-           - The reference tool call (serialised as JSON),
+           - The reference tool call (serialized as JSON),
              or "No tool required" if reference_tool_call is None
            - The list of available tools with their schemas
       3. Call client.messages.create() with TOOL_CALL_JUDGE_SYSTEM
@@ -178,11 +178,11 @@ def evaluate_agent_trajectory(
     raise NotImplementedError("Implement evaluate_agent_trajectory() — Exercise 3")
 
 
-# ── Exercise 5: Serialisation ─────────────────────────────────────────────────
+# ── Exercise 5: Serialization ─────────────────────────────────────────────────
 
 def to_run_record(evaluation: TaskEvaluation) -> dict:
     """
-    Serialise a TaskEvaluation for inclusion in the Chapter 2
+    Serialize a TaskEvaluation for inclusion in the Chapter 2
     eval run record format.
 
     TODO (Exercise 5):

@@ -174,7 +174,7 @@ def run_monitor(
     )
 
 
-# ── Exercise 4: Serialisation ─────────────────────────────────────────────────
+# ── Exercise 4: Serialization ─────────────────────────────────────────────────
 
 def to_run_record(result: FreshnessMonitorResult) -> dict:
     return {

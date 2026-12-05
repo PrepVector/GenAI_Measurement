@@ -214,7 +214,7 @@ class TestExercise3MonitorRun:
 
 # ── Exercise 4 ────────────────────────────────────────────────────────────────
 
-class TestExercise4Serialisation:
+class TestExercise4Serialization:
 
     @pytest.fixture(scope="class")
     def record(self):
@@ -242,7 +242,7 @@ class TestExercise4Serialisation:
         ]:
             assert key in pricing, f"Missing key: {key}"
 
-    def test_json_serialisable(self, record):
+    def test_json_serializable(self, record):
         dumped = json.dumps(record)
         assert len(dumped) > 0
 

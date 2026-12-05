@@ -211,9 +211,9 @@ class TestExercise4:
         ]:
             assert key in pricing
 
-    def test_serialisable_to_json(self, record):
-        """The run record must be JSON-serialisable."""
-        json.dumps(record)   # raises if not serialisable
+    def test_serializable_to_json(self, record):
+        """The run record must be JSON-serializable."""
+        json.dumps(record)   # raises if not serializable
 
     def test_timestamp_is_iso_format(self, record):
         """Timestamp must be parseable ISO format."""

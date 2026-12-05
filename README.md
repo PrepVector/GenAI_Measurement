@@ -5,7 +5,7 @@ This repository contains the hands-on code exercises for the book
 *The GenAI Measurement Playbook* by Minha Hwang and Manisha Arora,
 published by Packt Publishing.
 
-## How this repo is organised
+## How this repo is organized
 
 Each chapter that contains a hands-on exercise has its own folder.
 Inside each chapter folder you will find:
@@ -44,7 +44,7 @@ Inside each chapter folder you will find:
 
 5. Navigate to the exercise you want to work on and run the tests:
 ```bash
-   cd chapter_03/hands_on/section_3_agent_evaluator
+   cd chapter_03/hands_on/agent_evaluator
    pytest tests/ -v
 ```
 

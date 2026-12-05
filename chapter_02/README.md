@@ -35,8 +35,8 @@ to the measurement pipeline. Diff-based debugging.
 
 | Section | Exercise | Folder | API key needed |
 |---------|----------|--------|---------------|
-| 4 | Freshness monitoring pipeline | `hands_on/section_4_freshness_monitor/` | No |
-| 5 | Versioned eval run record | `hands_on/section_5_eval_run_record/` | No |
+| 4 | Freshness monitoring pipeline | `hands_on/freshness_monitor/` | No |
+| 5 | Versioned eval run record | `hands_on/eval_run_record/` | No |
 
 ## Prerequisites
 
@@ -46,13 +46,9 @@ to the measurement pipeline. Diff-based debugging.
 
 ## Getting started
 
-From the repo root:
+Run the tests from inside an exercise folder:
 ```bash
-# Run all Chapter 2 tests
-pytest chapter_02/ -v
-
-# Run a specific exercise
-cd chapter_02/hands_on/section_4_freshness_monitor
+cd chapter_02/hands_on/freshness_monitor
 pytest tests/ -v
 ```
 

@@ -9,7 +9,7 @@ A versioned evaluation run record system that:
 - Builds structured run records that link every metric score to the
   exact set of artifacts (model, prompt, index, dataset, judge prompt)
   that produced it
-- Serialises run records to JSON for storage alongside evaluation results
+- Serializes run records to JSON for storage alongside evaluation results
 - Diffs two run records to identify which artifacts changed and how
   metrics shifted between them
 - Scans a run history to find the first run where a metric regressed
@@ -36,15 +36,15 @@ analysis from guesswork into a structured comparison.
 
 | Exercise | Function(s) to implement | Concepts |
 |----------|--------------------------|---------|
-| 1 | `hash_file_content()`, `hash_dataset()` | SHA-256, deterministic serialisation |
-| 2 | `build_run_record()`, `run_record_to_dict()` | Dataclass construction, serialisation |
+| 1 | `hash_file_content()`, `hash_dataset()` | SHA-256, deterministic serialization |
+| 2 | `build_run_record()`, `run_record_to_dict()` | Dataclass construction, serialization |
 | 3 | `diff_run_records()` | Artifact comparison, metric deltas, guardrail status |
 | 4 | `find_regression()`, `attribute_regression()` | History scanning, root cause attribution |
 
 ## Running the tests
 
 ```bash
-cd chapter_02/hands_on/section_5_eval_run_record
+cd chapter_02/hands_on/eval_run_record
 pytest tests/ -v
 
 # Run one exercise at a time

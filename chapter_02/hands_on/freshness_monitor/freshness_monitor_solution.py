@@ -66,7 +66,7 @@ def ingestion_lag_hours(docs: List[IndexedDocument], now: datetime) -> float:
     if not docs:
         # float("inf") is semantically correct: a domain with no documents
         # has an unbounded ingestion lag. This also makes threshold checks
-        # trivially true, which is the right behaviour — an empty domain
+        # trivially true, which is the right behavior — an empty domain
         # should always be flagged.
         return float("inf")
     return (now - max(d.ingested_at for d in docs)).total_seconds() / 3600

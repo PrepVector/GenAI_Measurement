@@ -353,7 +353,7 @@ def build_diagnostic_report(
     )
 
 
-# ── Exercise 5: Serialisation ─────────────────────────────────────────────────
+# ── Exercise 5: Serialization ─────────────────────────────────────────────────
 
 def trace_to_run_record(trace: AgentTrace) -> dict:
     return {

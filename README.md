@@ -58,6 +58,7 @@ Inside each chapter folder you will find:
 | Chapter 10 | When randomization is not possible and what can go wrong | Confounding, mediator and collider simulations, selection and diagnostic checks |
 | Chapter 11 | Difference-in-differences and interrupted time series | Rollout, event-study and violation simulations, staged-rollout and segmented-regression estimators |
 | Chapter 12 | Matching, propensity scores, and synthetic control | Propensity, matching, weighting and doubly robust estimators, synthetic control with placebo checks, Rosenbaum bounds |
+| Chapter 13 | Instrumental variables, regression discontinuity, and heterogeneous effects | Two-stage least squares with weak-instrument and exclusion checks, local linear discontinuity estimates with density and placebo checks, subgroup and interaction analysis, doubly robust learner with calibration and targeting |
 
 ## A note on solutions
 
